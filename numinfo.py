@@ -1,7 +1,9 @@
 from termcolor import colored
 import phonenumbers
+import pyfiglet
 from phonenumbers import geocoder, carrier, timezone, number_type, PhoneNumberType, PhoneNumberFormat
 
+banner = pyfiglet.figlet_format("NumInfo")
 # 🔒 Custom blacklist for spam/abuse detection
 blacklist = ["+911234567890", "+919876543210"]
 
@@ -54,6 +56,7 @@ def phone_info(number):
 
 # -------- Main Loop --------
 while True:
+    print(colored(banner, "green"))
     user_number = input(colored("Enter Phone Number: ", "magenta"))
     print(phone_info(user_number))
 
