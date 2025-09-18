@@ -57,7 +57,7 @@ def phone_info(number):
 # -------- Main Loop --------
 while True:
     print(colored(banner, "green"))
-    user_number = input(colored("Enter Phone Number: ", "magenta"))
+    user_number = input(colored("Enter Phone Number with + and country code: ", "magenta"))
     print(phone_info(user_number))
 
     choice = input(colored("\nDo you want to try again? (y/n): ", "yellow")).strip().lower()
